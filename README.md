@@ -1,5 +1,9 @@
-# Precipitated Opioid Withdrawal: A Multidimensional Analysis Spanning Psychopharmacology, Neurobiology, Systems Neuroscience, Neuropsychology, and Subjective Experience
+<img width="1000" height="598" alt="1000035230" src="https://github.com/user-attachments/assets/63005fee-29d3-484f-9aab-2e568c1718d9" />
+<div align="center">
+  
+### Precipitated Opioid Withdrawal: A Multidimensional Analysis Spanning Psychopharmacology, Neurobiology, Systems Neuroscience, Neuropsychology, and Subjective Experience
 
+</div>
 ---
 
 ## **Key Takeaways**
